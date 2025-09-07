@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const TransactionStatus = () => {
   const [orderId, setOrderId] = useState('');

@@ -283,9 +283,9 @@ VITE_APP_NAME=School Payment Dashboard
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [@uday](https://github.com/udayn32)
+- LinkedIn: [uday-naik](https://www.linkedin.com/in/uday-naik-199506254/)
+- Email: udaynaik057@gmail.com
 
 ## 🙏 Acknowledgments
 
